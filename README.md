@@ -1,4 +1,4 @@
-# OBS Lab — odovzdávací systém s AI hodnotením
+#  OBS Lab — odovzdávací systém s AI hodnotením
 
 Statická webová aplikácia (`index.html`) + Vercel serverless funkcie v `api/`, ktoré bezpečne volajú
 Anthropic API, ukladajú hodnotenie do databázy a poskytujú učiteľovi tabuľku známok a metodickú
