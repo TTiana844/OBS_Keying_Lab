@@ -1,10 +1,14 @@
 {
   "name": "obslab-ai-hodnotenie",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "description": "Odovzdávací systém pre 10 cvičení OBS Lab (živé vysielanie a video produkcia v OBS Studio) s AI hodnotením cez Anthropic API, ukladaním do databázy (Vercel serverless funkcie + Upstash Redis), kódom triedy a metodickou príručkou pre učiteľa.",
   "scripts": {
-    "dev": "vercel dev"
+    "dev": "vercel dev",
+    "test": "node test/pin.test.mjs && node test/similar.test.mjs && node test/oral.test.mjs && node test/evaluate.test.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "0.4.4"
   }
 }
